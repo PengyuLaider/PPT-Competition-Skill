@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="给 Codex 一个比赛想法，完成有证据的申报材料、分层 PSD、可编辑 PPT 与答辩稿。下载工具和可修改的校园示例。">
+  <meta name="theme-color" content="#153c36">
+  <title>PPT 大赛 Skill · 安装与作品示例</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="top"><div class="wrap top-inner">
+    <a class="brand" href="#main"><span class="mark" aria-hidden="true"></span>PPT 大赛 Skill</a>
+    <nav aria-label="主要导航"><a href="#examples">作品示例</a><a href="#install">安装</a><a href="https://github.com/PengyuLaider/PPT-Competition-Skill">GitHub ↗</a></nav>
+  </div></header>
+  <main id="main">
+    <section class="hero"><div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="overline">CODEX SKILL <span>/</span> MIT</p>
+        <h1>PPT 大赛 Skill</h1>
+        <p class="lead">从一个参赛想法，做到现场答辩。</p>
+        <p class="description">让 Codex 查资料、写申报书、画技术图，再把选中的设计做成能改字、换图、改数据的 PPT 和海报。</p>
+        <div class="actions"><a class="button primary" href="downloads/competition-pitch-kit.zip" download>下载 Skill <span aria-hidden="true">↓</span></a><a class="text-link" href="#install">查看安装步骤 <span aria-hidden="true">→</span></a></div>
+      </div>
+      <figure class="hero-art"><img src="media/showcase.webp" width="1400" height="750" alt="校园报修分流样例的可编辑幻灯片与同风格海报"><figcaption>校园报修分流 · 同一份示例数据，制作路演稿与海报</figcaption></figure>
+    </div></section>
+    <section id="examples" class="wrap section">
+      <div class="section-title"><div><h2>先试改一份作品</h2><p>虚构教学题设中，两组各有 5 单报修，转派数分别为 3 单和 1 单。</p></div>
+        <a class="text-link" href="downloads/campus-repair.zip" download>下载完整样例 ↓</a></div>
+      <div class="gallery">
+        <article class="preview"><a href="downloads/campus-repair.pptx" download aria-label="下载两页可编辑路演稿"><img src="media/slide.webp" width="960" height="540" loading="lazy" alt="第二张幻灯片，用柱状图比较两组报修单的转派次数"></a>
+          <div class="card-copy"><h3>两页路演稿</h3><p>改标题，移动流程节点，编辑第二页图表的数据。</p><a class="text-link" href="downloads/campus-repair.pptx" download>下载 PPTX ↓</a></div></article>
+        <article class="preview poster"><a href="downloads/campus-repair.psd" download aria-label="下载分层海报"><img src="media/poster.webp" width="600" height="900" loading="lazy" alt="带原生标题文字层和独立流程图、数据图层的竖版海报"></a>
+          <div class="card-copy"><h3>分层宣传海报</h3><p>单改标题，隐藏图层组，检查底图和文字能否独立调整。</p><a class="text-link" href="downloads/campus-repair.psd" download>下载 PSD ↓</a></div></article>
+      </div>
+    </section>
+    <section id="install" class="install"><div class="wrap install-grid">
+      <div><h2>安装到 Codex</h2><ol>
+        <li><a href="downloads/competition-pitch-kit.zip" download>下载 ZIP</a>，解压出 <code>competition-pitch-kit</code>。</li>
+        <li>把文件夹放进 <code>~/.codex/skills/</code>。如设有 <code>CODEX_HOME</code>，用该目录下的 <code>skills/</code>。</li>
+        <li>在比赛文件夹开启新聊天，粘贴右侧指令并换成你的想法。</li>
+      </ol></div>
+      <div class="prompt"><div class="prompt-top"><h3>第一条指令</h3><button type="button" id="copy-prompt">复制指令</button></div>
+        <pre id="start-prompt">用 $competition-pitch-kit 准备比赛。我的 idea 是［一句话描述］。
+先对照本届规则建立项目，推进资料查找、申报写作、绘图、分层海报、可编辑 PPT 与答辩稿。
+给我看检查清单和进度条。视觉方向先用一张真实内容样稿让我选。</pre>
+        <p role="status" id="copy-status" aria-live="polite"></p>
+      </div>
+    </div></section>
+    <section class="wrap section stages"><h2>从哪个阶段接手？</h2>
+      <details open><summary>只有一个 idea</summary><p>从项目卡、目标用户、替代方案和最小验证开始。区分已证实、待核查和拟验证的主张，再按赛事模板写作。 <a href="https://github.com/PengyuLaider/PPT-Competition-Skill/blob/main/competition-pitch-kit/references/materials.md">调研与申报指南 ↗</a></p></details>
+      <details><summary>有海报或 PPT 参考图</summary><p>用真实内容试选风格，已选中的背景、标识和文字分别记录。确认视觉稿后按语义拆件，生成能独立修改的成品。 <a href="https://github.com/PengyuLaider/PPT-Competition-Skill/blob/main/competition-pitch-kit/references/art-direction.md">定稿与修改指南 ↗</a></p></details>
+      <details><summary>正在准备上台</summary><p>按时长编排逐页讲稿，核验现场媒体，把评委追问指向备查页、原始数据和证据原件。 <a href="https://github.com/PengyuLaider/PPT-Competition-Skill/blob/main/competition-pitch-kit/references/defense.md">答辩与归档指南 ↗</a></p></details>
+    </section>
+  </main>
+  <footer><div class="wrap"><strong>PPT 大赛 Skill</strong><span><a href="https://github.com/PengyuLaider/PPT-Competition-Skill">GitHub</a> · <a href="https://github.com/PengyuLaider/PPT-Competition-Skill/blob/main/LICENSE">MIT License</a></span></div></footer>
+  <script src="copy.js" defer></script>
+</body>
+</html>

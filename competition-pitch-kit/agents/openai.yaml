@@ -1,0 +1,4 @@
+interface:
+  display_name: "竞赛-路演全家桶-从想法到答辩交付"
+  short_description: "根据赛事要求，完成调研、申报材料、分层海报、可编辑路演稿和赛后归档"
+  default_prompt: "用 $competition-pitch-kit 从我的比赛 idea 开始，按赛事要求推进到答辩和归档，并用清单与进度条汇报。"
